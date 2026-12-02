@@ -12,6 +12,7 @@
 - **vue3-components** - Vue3 组件开发指南
 - **thesis-ai-integration** - 论文 AI 集成方案
 - **postgresql-optimization** - PostgreSQL 性能优化
+- **engineering-workflow** - 编程纪律：澄清需求、外科式修改、TDD、根因诊断、读陌生代码库、验证、交接
 
 ## 使用方式
 
